@@ -1,6 +1,6 @@
 Welcome to the system-design wiki!
 
-### SOLID Principles ###
+### [SOLID Principles](https://github.com/magnifer/system-design/wiki/Solid-Principles) ###
 * Single Responsibility Principle
 * Open Close Principle
 * Liskov Substitution Principle
