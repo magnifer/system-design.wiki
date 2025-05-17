@@ -39,3 +39,17 @@ Lets implement SRP [SINGLE RESPONSIBILITY PRINCIPLE](https://github.com/magnifer
   * structured, readability and reusability is improved.
   * Easier to test and debug, as each module can be verified in isolation.
   * Simpler to modify, because changes in one functionality are localized and less likely to affect unrelated components.
+
+***
+Moving on to OCP [OPEN CLOSE PRINCIPLE](https://github.com/magnifer/system-design/blob/main/solid_principles/02-open_close_principle/open_close_principle.cpp)
+* Now, if we want to implement new functionalities:
+  * Add new board mechanism
+  * Add more features to our board
+  * use different dice behaviour, we have to modify existing classes.
+* What should we do?
+  * Create a dice interface IDice. Benefits? we can extend how dice behaves without modifying Game.
+  * Introduce concept like IBoardRule: we can add snake, ladder and new elements which modify position without changing board class. 
+***
+
+
+
